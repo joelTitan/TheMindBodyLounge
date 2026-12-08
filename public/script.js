@@ -116,5 +116,4 @@ document.addEventListener('DOMContentLoaded', function () {
     var end = el.getAttribute('data-expires') ? new Date(el.getAttribute('data-expires') + 'T00:00:00') : null;
     el.hidden = (start && now < start && !preview) || (end && now >= end);
   });
-  if (document.querySelector('.bf-bar:not([hidden])')) document.documentElement.classList.add('has-bf-bar');
 })();
