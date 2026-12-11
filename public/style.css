@@ -628,7 +628,7 @@ form.contact-form button[disabled] {
   }
 }
 
-/* Christmas gift cards (temporary; hidden from Dec 26 by data-expires) */
+/* Christmas gift cards (temporary; hidden from Jan 2 by data-expires) */
 .has-xmas-bar { --xmas-h: 34px; }
 
 .xmas-bar {
